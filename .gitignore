@@ -1,0 +1,30 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Datasets (not versioned)
+data/
+train/
+test/
+*.csv
+*.data
+*.wav
+*.zip
+
+# Model artifacts
+*.h5
+*.keras
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
